@@ -1,45 +1,56 @@
-<h1 align="center">Hi, I'm Faysal Ahmed 👋</h1>
-<p align="center">
-  <b>Final-Year Electrical & Electronic Engineering (EEE) Undergraduate</b><br>
-  University of Asia Pacific | Dhaka, Bangladesh
-</p>
+<div align="center">
+
+# Faysal Ahmed
+
+*VLSI & Embedded Systems • Circuit & System Simulation • C++ • MATLAB • AutoCAD*  
+EEE Final-Year Undergraduate @ University of Asia Pacific, Dhaka • Hardware & simulation engineering
+
+[![Portfolio](https://img.shields.io/badge/website-faysal62.github.io-2ea44f?style=flat-square)](https://faysal62.github.io)
+[![GitHub](https://img.shields.io/badge/github-faysal62-181717?style=flat-square&logo=github)](https://github.com/faysal62)
+
+</div>
 
 ---
 
-### 🧑‍💻 About Me
-I am a final-year EEE undergraduate passionate about *VLSI Design, **Embedded Systems, **Control Engineering, and **Hardware Simulation*. I enjoy building practical engineering projects—from circuit modeling and motor control systems to technical schematics—bridging theoretical concepts with real-world implementation.
+## About
 
-- 🎓 *Education:* B.Sc. in Electrical & Electronic Engineering (2023–2027), University of Asia Pacific
-- 🔭 *Focus Areas:* VLSI & Semiconductor Design, Embedded Systems, Control Systems, Digital Signal Processing
-- 🛠️ *Core Tools:* C++, MATLAB / Simulink, AutoCAD
-- 🌍 *Time Zone:* UTC +06:00 (Dhaka, Bangladesh)
+I am a final-year Electrical and Electronic Engineering (EEE) undergraduate at the University of Asia Pacific, Dhaka. My engineering interests center on *VLSI design, **embedded systems, **control systems, and **simulation-driven circuit and system modeling*.
 
----
+I enjoy working from core fundamentals—moving from mathematical modeling and control simulations to structured technical drafting and hardware-oriented problem solving—with a clear focus on accuracy and clean documentation.
 
-### 🛠️ Technical Skills & Tools
+## Current Focus (2026–2027)
 
-| Domain | Tools & Technologies |
+Strengthening practical skills in VLSI, embedded systems, and simulation workflows while completing final-year EEE coursework and building toward engineering and research opportunities.
+
+| Focus Area | Details |
 | :--- | :--- |
-| *Programming & Simulation* | C++ • MATLAB • Simulink |
-| *Hardware & Electronics* | Circuit Analysis • Control Systems (PID) • Digital Signal Processing |
-| *Design & Drafting* | AutoCAD (Electrical & Technical Schematics) |
-| *Documentation* | Microsoft Word • LaTeX • Git & GitHub |
+| *Core Domains* | VLSI Design, Embedded Systems, Control Systems |
+| *Programming & Simulation* | C++, MATLAB, Simulink, System & Signal Modeling |
+| *Drafting & Design* | AutoCAD (Electrical & Engineering Layouts) |
+| *Academic Timeline* | B.Sc. in EEE, University of Asia Pacific (2023–2027) |
+
+## Selected Projects & Work
+
+| Work | Summary |
+| :--- | :--- |
+| *DC Motor PID Speed Controller* | Designed and simulated a PID speed control system in MATLAB/Simulink to meet target response, stability, and steady-state accuracy requirements. |
+| *Signals, Systems & Numerical Methods* | Worked on signal analysis, system modeling, and numerical computation tasks in MATLAB for core EEE coursework. |
+| *Engineering Schematics & Drafting* | Created structured electrical and technical drawings using AutoCAD. |
+
+## Core Skills & Tools
+
+*Embedded & Hardware —* VLSI Design, Embedded Systems, Control Systems, Circuit Analysis  
+*Languages & Simulation —* C++, MATLAB, Simulink  
+*Design & Documentation —* AutoCAD, Git & GitHub, LaTeX, Microsoft Word  
+
+## Highlights
+
+* *B.Sc. in EEE (2023–2027)* — University of Asia Pacific, Dhaka
+* *Technical Direction* — Focused on hardware design, embedded systems, and simulation-based engineering
+* *Project Experience* — PID motor control simulation in MATLAB/Simulink and schematic drafting in AutoCAD
 
 ---
 
-### 📂 Featured Academic & Engineering Work
-- *DC Motor PID Speed Controller (MATLAB/Simulink):* Designed and simulated a closed-loop PID controller meeting strict settling time, overshoot, and steady-state error specifications.
-- *Signals, Systems & Numerical Modeling:* Implemented numerical methods and DSP algorithms in MATLAB for signal analysis and system simulation.
-- *Technical & Circuit Drafting:* Created structured electrical and engineering layouts using AutoCAD.
-
----
-
-### 📫 Connect & Collaborate
-- 💼 Open to academic collaborations, hardware/embedded system projects, and VLSI learning opportunities.
-- 🌐 Portfolio Website: Coming Soon (faysal62.github.io)
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=faysal62&show_icons=true&theme=tokyonight&hide_border=true" alt="Faysal's GitHub Stats" />
-</p>
+<div align="center">
+  <i>Open to engineering collaborations, embedded/hardware projects, and learning opportunities in VLSI and systems.</i>
+</div>
