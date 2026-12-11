@@ -3,7 +3,7 @@
 # Faysal Ahmed
 
 *VLSI & Embedded Systems • Circuit & System Simulation • C++ • MATLAB • AutoCAD*  
-EEE Final-Year Undergraduate @ University of Asia Pacific, Dhaka • Hardware & simulation engineering
+EEE Final-Year Undergraduate • Hardware & Simulation Engineering
 
 [![Portfolio](https://img.shields.io/badge/website-faysal62.github.io-2ea44f?style=flat-square)](https://faysal62.github.io)
 [![GitHub](https://img.shields.io/badge/github-faysal62-181717?style=flat-square&logo=github)](https://github.com/faysal62)
@@ -14,20 +14,20 @@ EEE Final-Year Undergraduate @ University of Asia Pacific, Dhaka • Hardware & 
 
 ## About
 
-I am a final-year Electrical and Electronic Engineering (EEE) undergraduate at the University of Asia Pacific, Dhaka. My engineering interests center on *VLSI design, **embedded systems, **control systems, and **simulation-driven circuit and system modeling*.
+I am a final-year Electrical and Electronic Engineering undergraduate, focusing on VLSI design, embedded systems, control engineering, and circuit and system simulation.
 
-I enjoy working from core fundamentals—moving from mathematical modeling and control simulations to structured technical drafting and hardware-oriented problem solving—with a clear focus on accuracy and clean documentation.
+I enjoy working from core fundamentals—moving from mathematical modeling and control simulations to technical drafting and hardware-oriented problem solving with clean documentation.
 
 ## Current Focus (2026–2027)
 
-Strengthening practical skills in VLSI, embedded systems, and simulation workflows while completing final-year EEE coursework and building toward engineering and research opportunities.
+Strengthening practical skills in VLSI, embedded systems, and simulation workflows while completing final-year coursework and preparing for engineering and research opportunities.
 
 | Focus Area | Details |
 | :--- | :--- |
 | *Core Domains* | VLSI Design, Embedded Systems, Control Systems |
 | *Programming & Simulation* | C++, MATLAB, Simulink, System & Signal Modeling |
 | *Drafting & Design* | AutoCAD (Electrical & Engineering Layouts) |
-| *Academic Timeline* | B.Sc. in EEE, University of Asia Pacific (2023–2027) |
+| *Graduation* | B.Sc. in EEE (2023–2027 Cohort) |
 
 ## Selected Projects & Work
 
@@ -45,9 +45,9 @@ Strengthening practical skills in VLSI, embedded systems, and simulation workflo
 
 ## Highlights
 
-* *B.Sc. in EEE (2023–2027)* — University of Asia Pacific, Dhaka
-* *Technical Direction* — Focused on hardware design, embedded systems, and simulation-based engineering
+* *University of Asia Pacific, Dhaka* — Final-Year EEE Undergraduate (2023–2027 Cohort)
 * *Project Experience* — PID motor control simulation in MATLAB/Simulink and schematic drafting in AutoCAD
+* *Work Style* — Structured problem solving, clean technical layouts, and clear documentation
 
 ---
 
